@@ -1,0 +1,53 @@
+body{
+	background-color: rgb(8, 8, 67);
+}
+.container{
+	position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 50%;
+	padding: 5%;
+	background-color: rgba(255, 255, 255, 0.197);
+	box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+	backdrop-filter: blur(5px);
+	border-radius: 16px;
+}
+
+.hdr{
+	margin-top: -6%;
+	margin-bottom: 10%;
+	text-align: center;
+	color: white;
+}
+.or{
+	color: white;
+}
+.forgot-password{
+	display: flex;
+    justify-content: end;
+}
+#login-btn{
+	color: black;
+	background-color: rgb(4, 181, 151);
+	border-color: rgb(4, 181, 151);;
+}
+#login-btn:hover{
+	font-size: 18px;
+	background-color: rgb(31, 126, 111);
+	border-color: rgb(31, 126, 111);
+}
+#google-login-btn{
+	font-weight: bold;
+	background-color: rgb(240, 190, 97);
+}
+#google-login-btn:hover{
+	background-color: rgb(244, 209, 143);
+}
+a{
+	text-decoration: none;
+	color: rgb(154, 169, 255);
+}
+h6{
+	color: white;
+}

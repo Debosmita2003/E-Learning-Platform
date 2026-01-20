@@ -1,0 +1,11 @@
+#course_content_header{
+	backdrop-filter: blur(16px) saturate(180%);
+    background-color: rgba(35, 42, 57, 0.75);
+	padding: 3%;
+}
+
+#course_content_body{
+	backdrop-filter: blur(16px) saturate(180%);
+    background-color: rgba(54, 63, 81, 0.75);
+	padding: 3%;
+}

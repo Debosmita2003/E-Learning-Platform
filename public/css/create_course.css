@@ -1,0 +1,47 @@
+
+body{
+	color: black;
+}
+
+.ck-editor__editable_inline{
+	height: 250px;
+}
+
+#create_course_form{
+	background-color: #C7E3E1;
+}
+#manage_chapter_form{
+	background-color: #C7E3E1;
+}
+
+#check_badge{
+	cursor: pointer;
+	border: black solid 1px;
+}
+
+.card{
+	width: 18rem;
+}
+
+#badgeCheck{
+	padding: 2rem;
+	padding-left: 5rem;
+}
+
+#switchCheckChecked{
+	cursor: pointer;
+}
+
+/* CSS */
+.custom-transparent-card {
+  color: white;
+  background-color: rgba(255, 255, 255, 0.1); /* Adjust opacity */
+  border: 1px solid rgba(255, 255, 255, 0.15);  /* subtle white border */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);  
+  border-radius: 16px; /* Optional rounded corners */
+  backdrop-filter: blur(10px);  
+}
+
+
+
+
